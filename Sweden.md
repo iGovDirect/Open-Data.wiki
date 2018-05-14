@@ -29,60 +29,8 @@ Jag har börjat ta kontakt med leverantörer som t.e.x. Visma för att förvarna
 Aktion: ska skickas ut till lista nedan
 
 
-### County APIs
-Sweden
+### Region API
 
-**1 February 2017**
-The 5 largest counties (of the 20) receives a request to open-data in accordance with the act 2010:566 on the re-use of the following public administration documents:
-
-
-1. Coming motions
-  
-2. Decision support documents
-  
-3. Results of votes
-
-As the data is required in the JSON format (the de facto standard for mobile apps) and a common output is needed, please find the the suggested format below.
-
-JSON Files
-The file type for JSON files is ".json"
-The MIME type for JSON text is "application/json"
-
-
-    {
-      "CountyMotions": {
-        "motion": [
-          {
-            "id": "1",
-            "title": "Utformningen av Skurubron",
-            "author": "Christina Ståldal, Mikael Carlsson och Johan Kjellman (NL)",
-            "proposalText": "Miljö- och stadsbyggnadsnämnden föreslår att kommunfullmäktige avslår att utreda förutsättningarna för att bygga förskolan eftersom det.....",
-            "dateOfVoting": "2013/04/15",
-            "supportDocuments": "url, url"
-    
-          },
-          {
-            "id": "2",
-            "title": "",
-            "author": ""
-          },
-          {
-            "id": "3",
-            "title": "",
-            "author": ""
-          }
-        ]
-      }
-    }
-
-Best practice building a JSON API
-
-
-1. Support gzip compression
-  
-2. Provide a useful error message
-
-Read more here
 
 SKL
 The head of open-data Anders Nordh (08-452 74 35, anders.nordh@skl.se) at SKL (the Swedish Association of municipalities and counties) was contacted to help.
