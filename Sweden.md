@@ -135,21 +135,38 @@ Request for API sent to norrkoping.kommun@norrkoping.se
 
 31. Sollentuna (70 899 inhabitants) - Request for API sent to kontaktcenter@sollentuna.se
 
-06. Täby (69 121 inhabitants) - Request for API sent to tabykommun@taby.se
-07. Kalmar (66 180 inhabitants) - Request for API sent to kommun@kalmar.se
-08. Karlskrona (66 102 inhabitants) - Request for API sent to karlskrona.kommun@karlskrona.se
+32. Täby (69 121 inhabitants) - Request for API sent to tabykommun@taby.se
+
+33. Kalmar (66 180 inhabitants) - Request for API sent to kommun@kalmar.se
+
+34. Karlskrona (66 102 inhabitants) - Request for API sent to karlskrona.kommun@karlskrona.se
+
 09. Mölndal (64 056 inhabitants) - Complied: Procurement process 2017 includes JSON API in requirement specification. Contact persons: Josefin Ludvigsson
+
 10. Varberg (61 571 inhabitants) - Contact person: Markus Andersson, Uses Public 360°
+
 11. Östersund (61 556 inhabitants) - Request for API sent to kundcenter@ostersund.se
+
 12. Norrtälje (59 268 inhabitants) - Request for API sent to kontaktcenter@norrtalje.se
+
 13. Gotland (57 800 inhabitants) - Request for API sent to regiongotland@gotland.se
+
 14. Trollhättan (57 616 inhabitants) - Request for API sent to trollhattans.stad@trollhattan.se
+
 15. Falu (57 532 inhabitants) - Request for API sent to kontaktcenter@falun.se
+
 16. Örnsköldsvik (55 903 inhabitants) - Request for API sent to kommunen@ornskoldsvik.se
+
 17. Uddevalla (54 964 inhabitants) - Request for API sent to kommunen@uddevalla.se
+
 18. Nyköping (54 837 inhabitants) - Request for API sent to kommun@nykoping.se
+
 19. Skövde (53 958 inhabitants) - Request for API sent to skovdekommun@skovde.se
+
 20. Borlänge (51 421 inhabitants) - Request for API sent to kommun@borlange.se
+
 21. Hässleholm (51 243 inhabitants) - Request for API sent through webpage
+
 22. Sundbyberg (47 316 inhabitants) - Looking for a solution (ECM: Public 360°).
+
 23. Tyresö (46 992 inhabitants) - Uses W3D3 from Formpipe. Looking for a solution. Contact person: Anna Sundling
