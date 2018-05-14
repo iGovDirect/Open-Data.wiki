@@ -107,66 +107,66 @@ Request for API sent to norrkoping.kommun@norrkoping.se
 
 17. **Nacka** (98 949 inhabitants) - Contact person: Mihaela Eklund (IT-Project Leader). Uses Platina from Formpipe. Looking for a solution.
 
-18. Sundsvall (98 214 inhabitants) - Request for API sent to sundsvalls.kommun@sundsvall.se
+18. **Sundsvall** (98 214 inhabitants) - Request for API sent to sundsvalls.kommun@sundsvall.se
 
-19. Halmstad (98 095 inhabitants) - In progress: Looking for a solution (implementing Visma Ciceron). Website built on SiteVision implemented by Pulsen. Contact persons:
+19. **Halmstad** (98 095 inhabitants) - In progress: Looking for a solution (implementing Visma Ciceron). Website built on SiteVision implemented by Pulsen. Contact persons:
 
-20. Södertälje (94 308 inhabitants) - Request for API sent to kontaktcenter@sodertalje.se
+20. **Södertälje** (94 308 inhabitants) - Request for API sent to kontaktcenter@sodertalje.se
 
-21. Botkyrka (90 274 inhabitants) - Request for API sent to kontaktcenter@botkyrka.se
+21. **Botkyrka** (90 274 inhabitants) - Request for API sent to kontaktcenter@botkyrka.se
 
-22. Karlstad (89 945 inhabitants) - Request for API sent to karlstadskommun@karlstad.se
+22. **Karlstad** (89 945 inhabitants) - Request for API sent to karlstadskommun@karlstad.se
 
-23. Växsjö (89 120 inhabitants) - Request for API sent to info@vaxjo.se. Uses Ciceron
+23. **Växsjö** (89 120 inhabitants) - Request for API sent to info@vaxjo.se. Uses Ciceron
 
-24. Haninge (85 245 inhabitants) - Contact person: Jenny Lagebjörk, Administrative Director, 08-606 48 90 Status: Uses Formpipe W3DC and Meetings, but is considering Meetings Plus App. Was asked to include in the requirement specifications that the API the iPad app uses is also made public, hence open-data (JSON API).
+24. **Haninge** (85 245 inhabitants) - Contact person: Jenny Lagebjörk, Administrative Director, 08-606 48 90 Status: Uses Formpipe W3DC and Meetings, but is considering Meetings Plus App. Was asked to include in the requirement specifications that the API the iPad app uses is also made public, hence open-data (JSON API).
 
-25. Kristianstad (82 905 inhabitants) - Request for API sent to kommun@kristianstad.se
+25. **Kristianstad** (82 905 inhabitants) - Request for API sent to kommun@kristianstad.se
 
-26. Kungsbacka (80 159 inhabitants) - Complied: JSON API will be released summer 2017 (using Lex talk)
+26. **Kungsbacka** (80 159 inhabitants) - Complied: JSON API will be released summer 2017 (using Lex talk)
 
-27. Solna (77 807 inhabitants) - Request for API sent through website
+27. **Solna** (77 807 inhabitants) - Request for API sent through website
 
-28. Luleå (76 722 inhabitants) - Request for API sent to lulea.kommun@lulea.se
+28. **Luleå** (76 722 inhabitants) - Request for API sent to lulea.kommun@lulea.se
 
-29. Järfälla (74 004 inhabitants) - Request for API sent through website
+29. **Järfälla** (74 004 inhabitants) - Request for API sent through website
 
-30. Skellefteå (72 185 inhabitants) - Request for API sent through website
+30. **Skellefteå** (72 185 inhabitants) - Request for API sent through website
 
-31. Sollentuna (70 899 inhabitants) - Request for API sent to kontaktcenter@sollentuna.se
+31. **Sollentuna** (70 899 inhabitants) - Request for API sent to kontaktcenter@sollentuna.se
 
-32. Täby (69 121 inhabitants) - Request for API sent to tabykommun@taby.se
+32. **Täby** (69 121 inhabitants) - Request for API sent to tabykommun@taby.se
 
-33. Kalmar (66 180 inhabitants) - Request for API sent to kommun@kalmar.se
+33. **Kalmar** (66 180 inhabitants) - Request for API sent to kommun@kalmar.se
 
-34. Karlskrona (66 102 inhabitants) - Request for API sent to karlskrona.kommun@karlskrona.se
+34. **Karlskrona** (66 102 inhabitants) - Request for API sent to karlskrona.kommun@karlskrona.se
 
-09. Mölndal (64 056 inhabitants) - Complied: Procurement process 2017 includes JSON API in requirement specification. Contact persons: Josefin Ludvigsson
+09. **Mölndal** (64 056 inhabitants) - Complied: Procurement process 2017 includes JSON API in requirement specification. Contact persons: Josefin Ludvigsson
 
-10. Varberg (61 571 inhabitants) - Contact person: Markus Andersson, Uses Public 360°
+10. **Varberg** (61 571 inhabitants) - Contact person: Markus Andersson, Uses Public 360°
 
-11. Östersund (61 556 inhabitants) - Request for API sent to kundcenter@ostersund.se
+11. **Östersund** (61 556 inhabitants) - Request for API sent to kundcenter@ostersund.se
 
-12. Norrtälje (59 268 inhabitants) - Request for API sent to kontaktcenter@norrtalje.se
+12. **Norrtälje** (59 268 inhabitants) - Request for API sent to kontaktcenter@norrtalje.se
 
-13. Gotland (57 800 inhabitants) - Request for API sent to regiongotland@gotland.se
+13. **Gotland** (57 800 inhabitants) - Request for API sent to regiongotland@gotland.se
 
-14. Trollhättan (57 616 inhabitants) - Request for API sent to trollhattans.stad@trollhattan.se
+14. **Trollhättan** (57 616 inhabitants) - Request for API sent to trollhattans.stad@trollhattan.se
 
-15. Falu (57 532 inhabitants) - Request for API sent to kontaktcenter@falun.se
+15. **Falu** (57 532 inhabitants) - Request for API sent to kontaktcenter@falun.se
 
-16. Örnsköldsvik (55 903 inhabitants) - Request for API sent to kommunen@ornskoldsvik.se
+16. **Örnsköldsvik** (55 903 inhabitants) - Request for API sent to kommunen@ornskoldsvik.se
 
-17. Uddevalla (54 964 inhabitants) - Request for API sent to kommunen@uddevalla.se
+17. **Uddevalla** (54 964 inhabitants) - Request for API sent to kommunen@uddevalla.se
 
-18. Nyköping (54 837 inhabitants) - Request for API sent to kommun@nykoping.se
+18. **Nyköping** (54 837 inhabitants) - Request for API sent to kommun@nykoping.se
 
-19. Skövde (53 958 inhabitants) - Request for API sent to skovdekommun@skovde.se
+19. **Skövde** (53 958 inhabitants) - Request for API sent to skovdekommun@skovde.se
 
-20. Borlänge (51 421 inhabitants) - Request for API sent to kommun@borlange.se
+20. **Borlänge** (51 421 inhabitants) - Request for API sent to kommun@borlange.se
 
-21. Hässleholm (51 243 inhabitants) - Request for API sent through webpage
+21. **Hässleholm** (51 243 inhabitants) - Request for API sent through webpage
 
-22. Sundbyberg (47 316 inhabitants) - Looking for a solution (ECM: Public 360°).
+22. **Sundbyberg** (47 316 inhabitants) - Looking for a solution (ECM: Public 360°).
 
-23. Tyresö (46 992 inhabitants) - Uses W3D3 from Formpipe. Looking for a solution. Contact person: Anna Sundling
+23. **Tyresö** (46 992 inhabitants) - Uses W3D3 from Formpipe. Looking for a solution. Contact person: Anna Sundling
