@@ -72,34 +72,32 @@ Logos in SVG.
 
 50 Largest Municipalities
 
-1. Stockholm (932 917 inhabitants) - In progress: Looking for a solution (ECM: Ciceron) Contact persons: Christer Forsberg Philip, Head of the Open Data
+1. **Stockholm** (932 917 inhabitants) - In progress: Looking for a solution (ECM: Ciceron) Contact persons: Christer Forsberg Philip, Head of the Open Data
 
-2. Göteborgs (554 540 inhabitants) - Complied: Procurement process 2017 includes JSON API in requirement specification. Contact persons: Kim Lantto, Development Leader for the City of Gothenburg
+2. **Göteborgs** (554 540 inhabitants) - Complied: Procurement process 2017 includes JSON API in requirement specification. Contact persons: Kim Lantto, Development Leader for the City of Gothenburg
 
-3. Malmö (326 645 inhabitants) - Request for API sent to malmostad@malmo.se
+3. **Malmö** (326 645 inhabitants) - Request for API sent to malmostad@malmo.se
 
-4. Uppsala (213 333 inhabitants) - Request for API sent to uppsala.kommun@uppsala.se
+4. **Uppsala** (213 333 inhabitants) - Request for API sent to uppsala.kommun@uppsala.se
 
-5. Linköpings (155 219 inhabitants) - Uses W3D3 från Formpipe. Started a project to standardize data output, but abandon it due to not enough time. Very interested in acting as a pilot for a upgrade. Contact persons: Susanne Aman, Permanent Secretary
+5. **Linköping** (155 219 inhabitants) - Uses W3D3 från Formpipe. Started a project to standardize data output, but abandon it due to not enough time. Very interested in acting as a pilot for a upgrade. Contact persons: Susanne Aman, Permanent Secretary. Lars-Åke Ekström, Administrative Business Developer
 
-6. Lars-Åke Ekström, Administrative Business Developer
+6. **Västerås** (146 705 inhabitants) - Request for API sent through webpage
 
-7. Västerås (146 705 inhabitants) - Request for API sent through webpage
+7. **Örebro** (145 920 inhabitants) - Request for API sent to servicecenter@orebro.se
 
-8. Örebro (145 920 inhabitants) - Request for API sent to servicecenter@orebro.se
+8. **Helsingborg** (139 659 inhabitants) - Request for API sent to kontaktcenter@helsingborg.se
 
-9. Helsingborg (139 659 inhabitants) - Request for API sent to kontaktcenter@helsingborg.se
-
-10. Norrköping (138 625 inhabitants)
+9. **Norrköping** (138 625 inhabitants)
 Request for API sent to norrkoping.kommun@norrkoping.se
 
-11. Jönköping (134 785 inhabitants) - Complied: Procurement process 2017 includes JSON API in requirement specification.
+10. **Jönköping** (134 785 inhabitants) - Complied: Procurement process 2017 includes JSON API in requirement specification.
 
-12. Umeå (122 336 inhabitants) - Request for API sent to umea.kommun@umea.se
+11. **Umeå** (122 336 inhabitants) - Request for API sent to umea.kommun@umea.se
 
-13. Lund (118 150 inhabitants) - Complied: Working on JSON API targeting release spring 2017. (ECM: Formpipe w3d3)
+12. **Lund** (118 150 inhabitants) - Complied: Working on JSON API targeting release spring 2017. (ECM: Formpipe w3d3)
 
-14. Borås (109 591 inhabitants) - Request for API sent to boras.stad@boras.se. Will change to Ciceron 2017
+13. **Borås** (109 591 inhabitants) - Request for API sent to boras.stad@boras.se. Will change to Ciceron 2017
 
 15. Huddinge (106 940 inhabitants). Uses W3D3 från Formpipe.
 Eskilstuna (103 169 inhabitants)
