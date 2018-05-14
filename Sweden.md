@@ -12,7 +12,7 @@ Den uppenbara risken nu är att data öppnas upp i olika format och att arbete g
 
 ### Tidigare försök
 
-Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta denna data från kommuner, genom att "skrapa data" från kommunernas webbsidor. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, las projektet ner då blev för kostsamt med skrapning (då webbsidor ändras och resulterar i att koden hela tiden måste justeras). Han är väldigt positiv till mitt lösningsförslag då det med en enhetlig data formatering i JSON löser dessa problem och deras behov av datahämtningen kan tillgodoses.
+_Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta denna data från kommuner, genom att "skrapa data" från kommunernas webbsidor. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, las projektet ner då blev för kostsamt med skrapning (då webbsidor ändras och resulterar i att koden hela tiden måste justeras). Han är väldigt positiv till mitt lösningsförslag då det med en enhetlig data formatering i JSON löser dessa problem och deras behov av datahämtningen kan tillgodoses._
 
 
 ### Förslag till lösning
@@ -24,8 +24,7 @@ Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta d
   
 ### Status
 
-Jag har börjat ta kontakt med leverantörer som t.e.x. Visma för att förvarna om kommande krav från kommuner, t.e.x. produktansvarig Adam Holmkvist som lät positiv, men behövde prata med sina chefer först. Jag har svårt att estimera tidsåtgången, men jag kan ordna med rätt kompetens till projektet och är mycket angelägen om det påbörjas så snart som möjligt med tanke på problemet (och att projektet jag jobbar med är avhängigt av det blir löst).
-
+Kontakt med leverantörer som t.e.x. Visma har tagits för att förvarna om kommande krav från kommuner. Produktansvarig Adam Holmkvist som lät positiv, men behövde prata med sina chefer först.
 
 
 ### Region API
