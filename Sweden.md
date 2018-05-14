@@ -23,8 +23,6 @@ _Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta 
   
 2. Ta fram ”best practice” för kommuners hantering av överbelastnings-attacker (dDOS), dålig prestanda (p.g.a. flaskhalsar i bakomliggande system), optimering, övervakning av API m.m. (Jag har jobbat med dessa frågor åt b.l.a. riksdag/regering (via APICA) och dagens system är så komplexa att dålig API-prestanda känns som en risk, vilket skulle påverka apparna mycket negativt). Ev. last/stress av större API:er t.e.x. riksdagen, Stockholm Läns Landsting, m.m.
 
-### Region API
-
 
 ### SKL
 The head of open-data Anders Nordh (08-452 74 35, anders.nordh@skl.se) at SKL (the Swedish Association of municipalities and counties) was contacted to help.
@@ -32,7 +30,7 @@ Logos in SVG.
 
 There are 20 counties in Sweden. Each county "landsting" has a "landstingsfullmäktige" (a board of politicians voting on proposals).
 
-## 5 Largest Counties/Regions
+## 5/20 Counties (Regions)
 
 ### Stockholms läns landsting (Stockholm County)
 
