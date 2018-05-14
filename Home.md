@@ -48,3 +48,5 @@ Best practice building a JSON API
 1. Support gzip compression
   
 2. Provide a useful error message
+
+Sources: [Best Practices for Designing a Pragmatic RESTful API](https://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
