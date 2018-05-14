@@ -32,6 +32,8 @@ Logos in SVG.
 
 There are 20 counties in Sweden. Each county "landsting" has a "landstingsfullmäktige" (a board of politicians voting on proposals).
 
+## 5 Largest Counties/Regions
+
 ### Stockholms läns landsting (Stockholm County)
 
 Contact person: Dennis Larsson, Head of Digital, Elisabeth Levander, Kanslichef
