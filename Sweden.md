@@ -52,21 +52,15 @@ Note: The app Politik SLL is for councilors but is open to all. Includes agendas
 1 February 2017: Request for API sent to region@regionostergotland.se
 
 
-Municipality API
-
-
 1 February 2017
 
 The 50 largest municipalities (of the 290) receives a request to open-data in accordance with the act 2010:566 on the re-use of the following public administration documents:
-
-
-
 
 SKL
 The head of open-data Anders Nordh (08-452 74 35, anders.nordh@skl.se) at SKL (the Swedish Association of municipalities and counties) was contacted to help.
 Logos in SVG.
 
-## 50 Largest Municipalities
+## 50/200 Municipalities
 
 1. **Stockholm** (932 917 inhabitants) - In progress: Looking for a solution (ECM: Ciceron) Contact persons: Christer Forsberg Philip, Head of the Open Data
 
