@@ -26,28 +26,29 @@ _Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta 
 ### Region API
 
 
-SKL
+### SKL
 The head of open-data Anders Nordh (08-452 74 35, anders.nordh@skl.se) at SKL (the Swedish Association of municipalities and counties) was contacted to help.
 Logos in SVG.
 
 There are 20 counties in Sweden. Each county "landsting" has a "landstingsfullmäktige" (a board of politicians voting on proposals).
 
-Stockholms läns landsting (Stockholm County)
+### Stockholms läns landsting (Stockholm County)
 
 Contact person: Dennis Larsson, Head of Digital, Elisabeth Levander, Kanslichef
 Landstingsfullmäktige som app
+
 Note: The app Politik SLL is for councilors but is open to all. Includes agendas and documents for the county council meetings. ECM: Formpipe Platina
 
-Västra Götalands län
+### Västra Götalands län
 1 February 2017: Request for API sent to post@vgregion.se
 
-Region Uppsala
+### Region Uppsala
 1 February 2017: Request for API sent to region.uppsala@regionuppsala.se
 
-Södermanlands län
+### Södermanlands län
 1 February 2017: Request for API sent to landstinget.sormland@dll.se
 
-Region Östergötland
+### Region Östergötland
 1 February 2017: Request for API sent to region@regionostergotland.se
 
 
