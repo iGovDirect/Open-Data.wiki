@@ -70,7 +70,7 @@ SKL
 The head of open-data Anders Nordh (08-452 74 35, anders.nordh@skl.se) at SKL (the Swedish Association of municipalities and counties) was contacted to help.
 Logos in SVG.
 
-50 Largest Municipalities
+## 50 Largest Municipalities
 
 1. **Stockholm** (932 917 inhabitants) - In progress: Looking for a solution (ECM: Ciceron) Contact persons: Christer Forsberg Philip, Head of the Open Data
 
@@ -99,46 +99,42 @@ Request for API sent to norrkoping.kommun@norrkoping.se
 
 13. **Borås** (109 591 inhabitants) - Request for API sent to boras.stad@boras.se. Will change to Ciceron 2017
 
-15. Huddinge (106 940 inhabitants). Uses W3D3 från Formpipe.
-Eskilstuna (103 169 inhabitants)
-Request for API sent to info@eskilstuna.se
-Gävle (99 576 inhabitants)
-Request for API sent to gavle.kommun@gavle.se
-Nacka (98 949 inhabitants)
-Contact person: Mihaela Eklund (IT-Project Leader)
-Uses Platina from Formpipe. Looking for a solution.
-Sundsvall (98 214 inhabitants)
-Request for API sent to sundsvalls.kommun@sundsvall.se
-Halmstad (98 095 inhabitants)
-In progress: Looking for a solution (implementing Visma Ciceron)
-Website built on SiteVision implemented by Pulsen.
-Contact persons:
-Södertälje (94 308 inhabitants)
-Request for API sent to kontaktcenter@sodertalje.se
-Botkyrka (90 274 inhabitants)
-Request for API sent to kontaktcenter@botkyrka.se
-Karlstad (89 945 inhabitants)
-Request for API sent to karlstadskommun@karlstad.se
-Växsjö (89 120 inhabitants)
-Request for API sent to info@vaxjo.se
-Uses Ciceron
+14. **Huddinge** (106 940 inhabitants). Uses W3D3 från Formpipe.
 
-Haninge (85 245 inhabitants)
-Contact person: Jenny Lagebjörk, Administrative Director, 08-606 48 90
+15. **Eskilstuna** (103 169 inhabitants) - Request for API sent to info@eskilstuna.se
 
-Status: Uses Formpipe W3DC and Meetings, but is considering Meetings Plus App. Was asked to include in the requirement specifications that the API the iPad app uses is also made public, hence open-data (JSON API).
+16. **Gävle** (99 576 inhabitants) - Request for API sent to gavle.kommun@gavle.se
 
-Kristianstad (82 905 inhabitants)
-Request for API sent to kommun@kristianstad.se
+17. **Nacka** (98 949 inhabitants) - Contact person: Mihaela Eklund (IT-Project Leader). Uses Platina from Formpipe. Looking for a solution.
 
-Kungsbacka (80 159 inhabitants)
-Complied: JSON API will be released summer 2017 (using Lex talk)
+18. Sundsvall (98 214 inhabitants) - Request for API sent to sundsvalls.kommun@sundsvall.se
 
-01. Solna (77 807 inhabitants) - Request for API sent through website
-02. Luleå (76 722 inhabitants) - Request for API sent to lulea.kommun@lulea.se
-03. Järfälla (74 004 inhabitants) - Request for API sent through website
-04. Skellefteå (72 185 inhabitants) - Request for API sent through website
-05. Sollentuna (70 899 inhabitants) - Request for API sent to kontaktcenter@sollentuna.se
+19. Halmstad (98 095 inhabitants) - In progress: Looking for a solution (implementing Visma Ciceron). Website built on SiteVision implemented by Pulsen. Contact persons:
+
+20. Södertälje (94 308 inhabitants) - Request for API sent to kontaktcenter@sodertalje.se
+
+21. Botkyrka (90 274 inhabitants) - Request for API sent to kontaktcenter@botkyrka.se
+
+22. Karlstad (89 945 inhabitants) - Request for API sent to karlstadskommun@karlstad.se
+
+23. Växsjö (89 120 inhabitants) - Request for API sent to info@vaxjo.se. Uses Ciceron
+
+24. Haninge (85 245 inhabitants) - Contact person: Jenny Lagebjörk, Administrative Director, 08-606 48 90 Status: Uses Formpipe W3DC and Meetings, but is considering Meetings Plus App. Was asked to include in the requirement specifications that the API the iPad app uses is also made public, hence open-data (JSON API).
+
+25. Kristianstad (82 905 inhabitants) - Request for API sent to kommun@kristianstad.se
+
+26. Kungsbacka (80 159 inhabitants) - Complied: JSON API will be released summer 2017 (using Lex talk)
+
+27. Solna (77 807 inhabitants) - Request for API sent through website
+
+28. Luleå (76 722 inhabitants) - Request for API sent to lulea.kommun@lulea.se
+
+29. Järfälla (74 004 inhabitants) - Request for API sent through website
+
+30. Skellefteå (72 185 inhabitants) - Request for API sent through website
+
+31. Sollentuna (70 899 inhabitants) - Request for API sent to kontaktcenter@sollentuna.se
+
 06. Täby (69 121 inhabitants) - Request for API sent to tabykommun@taby.se
 07. Kalmar (66 180 inhabitants) - Request for API sent to kommun@kalmar.se
 08. Karlskrona (66 102 inhabitants) - Request for API sent to karlskrona.kommun@karlskrona.se
