@@ -1,5 +1,6 @@
-**1 February 2017**
-The 5 largest counties (of the 20) receives a request to open-data in accordance with the act 2010:566 on the re-use of the following public administration documents:
+# Standardized-Open-Data
+
+On February 2st, 2017, the 5 largest counties/regions (of 20) receives a request to open-data in accordance with the act 2010:566 on the re-use of the following public administration documents:
 
 
 1. Coming motions
@@ -47,4 +48,3 @@ Best practice building a JSON API
 1. Support gzip compression
   
 2. Provide a useful error message
-
