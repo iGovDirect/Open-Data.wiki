@@ -1,7 +1,8 @@
 # Standardized-Open-Data
 
-While mostly Parlaments comply to the EU directive of sharing data electronically through through open API's, many regions/counties and municipalities struggle to comply. The non-profit iGov.Direct® Foundation has therefor initiated a project in Sweden to try to agree on a standardized API structure.
+While most European Parlaments already comply to the EU directive of sharing it's data through API's, many regions/counties and municipalities struggle to comply. The non-profit iGov.Direct® Foundation has therefor initiated a project in Sweden to try to help setting a standardized API structure for all interested parties.
 
+The following is a first draft of the content:
 
 1. Coming motions
   
