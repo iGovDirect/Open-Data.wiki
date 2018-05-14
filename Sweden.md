@@ -7,7 +7,8 @@ Dom flesta kommuner är positiva och har gått med på att ta med detta i kravsp
 
 ### Problem
 
-Den uppenbara risken nu är att data öppnas upp i olika format och att arbete görs parallellt i kommuner med samma bakomliggande diarie-system. Jag tog därför kontakt med leverantörerna till diariesystemen för att förvarna om kommande krav och försöka enas om en enhetlig data formatering i JSON.
+Den uppenbara risken nu är att data öppnas upp i olika format och att arbete görs parallellt i kommuner med samma bakomliggande diarie-system. Kontakt med leverantörerna till diariesystemen har tagits för att förvarna om kommande krav och försöka enas om en enhetlig data formatering i JSON. Visma's produktansvarig Adam Holmkvist lät positiv, men behövde prata med sina chefer först.
+
 
 
 ### Tidigare försök
@@ -21,11 +22,6 @@ _Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta 
 1. Att ta fram en tydlig implementerings-guide för leverantörer av diarie-system (kravspec.) i samarbete med t.e.x. Stockholm’s Läns Landsting (intresserade), Stockholm Stad, Göteborg Stad (mycket intresserade), Linköping (mycket intresserade), Lund (akut intresserade, API klart i vår), Kungsbacka (akut intresserade, API klart i vår/sommar).
   
 2. Ta fram ”best practice” för kommuners hantering av överbelastnings-attacker (dDOS), dålig prestanda (p.g.a. flaskhalsar i bakomliggande system), optimering, övervakning av API m.m. (Jag har jobbat med dessa frågor åt b.l.a. riksdag/regering (via APICA) och dagens system är så komplexa att dålig API-prestanda känns som en risk, vilket skulle påverka apparna mycket negativt). Ev. last/stress av större API:er t.e.x. riksdagen, Stockholm Läns Landsting, m.m.
-  
-### Status
-
-Kontakt med leverantörer som t.e.x. Visma har tagits för att förvarna om kommande krav från kommuner. Produktansvarig Adam Holmkvist som lät positiv, men behövde prata med sina chefer först.
-
 
 ### Region API
 
