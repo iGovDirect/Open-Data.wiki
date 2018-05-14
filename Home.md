@@ -1,6 +1,6 @@
 # Standardized-Open-Data
 
-On February 2st, 2017, the 5 largest counties/regions (of 20) receives a request to open-data in accordance with the act 2010:566 on the re-use of the following public administration documents:
+While mostly Parlaments comply to the EU directive of sharing data electronically through through open API's, many regions/counties and municipalities struggle to comply. The non-profit iGov.Direct® Foundation has therefor initiated a project in Sweden to try to agree on a standardized API structure.
 
 
 1. Coming motions
