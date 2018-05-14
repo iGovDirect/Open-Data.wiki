@@ -71,31 +71,17 @@ The head of open-data Anders Nordh (08-452 74 35, anders.nordh@skl.se) at SKL (t
 Logos in SVG.
 
 50 Largest Municipalities
-![](https://raw.githubusercontent.com/igovdirect/Requirements-Specification/master/stockholm-stad.png)
 
-
-Stockholm (932 917 inhabitants)
-In progress: Looking for a solution (ECM: Ciceron)
-Contact persons: Christer Forsberg Philip, Head of the Open Data
-Göteborgs (554 540 inhabitants)
-Complied: Procurement process 2017 includes JSON API in requirement specification.
-Contact persons: Kim Lantto, Development Leader for the City of Gothenburg
-Malmö (326 645 inhabitants)
-Request for API sent to malmostad@malmo.se
-Uppsala (213 333 inhabitants)
-Request for API sent to uppsala.kommun@uppsala.se
-Linköpings (155 219 inhabitants)
-Uses W3D3 från Formpipe. Started a project to standardize data output, but abandon it due to not enough time. Very interested in acting as a pilot for a upgrade.
-Contact persons
-Susanne Aman, Permanent Secretary
-Lars-Åke Ekström, Administrative Business Developer
-Västerås (146 705 inhabitants)
-Request for API sent through webpage
-Örebro (145 920 inhabitants)
-Request for API sent to servicecenter@orebro.se
-Helsingborg (139 659 inhabitants)
-Request for API sent to kontaktcenter@helsingborg.se
-Norrköping (138 625 inhabitants)
+1. Stockholm (932 917 inhabitants) - In progress: Looking for a solution (ECM: Ciceron) Contact persons: Christer Forsberg Philip, Head of the Open Data
+2. Göteborgs (554 540 inhabitants) - Complied: Procurement process 2017 includes JSON API in requirement specification. Contact persons: Kim Lantto, Development Leader for the City of Gothenburg
+3. Malmö (326 645 inhabitants) - Request for API sent to malmostad@malmo.se
+4. Uppsala (213 333 inhabitants) - Request for API sent to uppsala.kommun@uppsala.se
+5. Linköpings (155 219 inhabitants) - Uses W3D3 från Formpipe. Started a project to standardize data output, but abandon it due to not enough time. Very interested in acting as a pilot for a upgrade. Contact persons: Susanne Aman, Permanent Secretary
+6. Lars-Åke Ekström, Administrative Business Developer
+7. Västerås (146 705 inhabitants) - Request for API sent through webpage
+8. Örebro (145 920 inhabitants) - Request for API sent to servicecenter@orebro.se
+9. Helsingborg (139 659 inhabitants) - Request for API sent to kontaktcenter@helsingborg.se
+10. Norrköping (138 625 inhabitants)
 Request for API sent to norrkoping.kommun@norrkoping.se
 Jönköping (134 785 inhabitants)
 Complied: Procurement process 2017 includes JSON API in requirement specification.
