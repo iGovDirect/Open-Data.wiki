@@ -48,7 +48,8 @@ Ledamöterna i landstingsfullmäktige använder en [iOS-app](https://itunes.appl
 
 3. **Malmö** (326 645 inv.) - Request for API sent to malmostad@malmo.se
 
-4. **Uppsala** (213 333 inv.) - Request for API sent to uppsala.kommun@uppsala.se
+4. **Uppsala** (213 333 inv.) - Förfrågan skickad till uppsala.kommun@uppsala.se. Olle Bergdahl, E-strateg
+Kommunledningskontoret
 
 5. **Linköping** (155 219 inv.) - Uses W3D3 från Formpipe. Started a project to standardize data output, but abandon it due to not enough time. Very interested in acting as a pilot for a upgrade. Contact persons: Susanne Aman, Permanent Secretary. Lars-Åke Ekström, Administrative Business Developer
 
