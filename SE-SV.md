@@ -1,7 +1,7 @@
 
 # Förfrågan till kommuner och landsting
 
-I februari 2017 fick 50 av Sveriges största kommuner och 5 landsting en förfrågan om att öppna data via ett JSON API ("öppen data" för mobil-appar) till kommande motioner, beslutsunderlag samt röstresultatet för kommun/landstings-fullmäktige. Begäran stöds av PSI-lagen tillsammans med offentlighetsprincipen.
+I början av 2017 ombads Sveriges största kommuner (50 av 290) och landsting (5 av 20) att "öppna data" för tredje parts mobil-appar (JSON API). Datan som efterfrågades var kommande motioner, beslutsunderlag samt röstresultatet för kommun/landstings-fullmäktige. Som stöd till begäran nämndes PSI-lagen, offentlighetsprincipen samt att existerande webbsidor är olämpliga. Som exempel har ett tidigare Vinnova-stött projekt kallat ”Protokollet” har försökt att hämta denna data från kommuner, genom att "skrapa data" från kommunernas webbsidor. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, las projektet ner då blev för kostsamt med skrapning (då webbsidor ändras och resulterar i att koden hela tiden måste justeras).
 
 
 ## Behov av standard
@@ -14,9 +14,6 @@ Efter att flera stora kommuner visat sig positiva och tagit med det efterfrågad
   
 2. Ta fram ”best practice” för kommuners hantering av överbelastnings-attacker (dDOS), dålig prestanda (p.g.a. flaskhalsar i bakomliggande system), optimering, övervakning av API m.m. (Jag har jobbat med dessa frågor åt b.l.a. riksdag/regering (via APICA) och dagens system är så komplexa att dålig API-prestanda känns som en risk, vilket skulle påverka apparna mycket negativt). Ev. last/stress av större API:er t.e.x. riksdagen, Stockholm Läns Landsting, m.m.
 
-### Tidigare försök
-
-_Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta denna data från kommuner, genom att "skrapa data" från kommunernas webbsidor. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, las projektet ner då blev för kostsamt med skrapning (då webbsidor ändras och resulterar i att koden hela tiden måste justeras)._
 
 ## Svar från kontaktade landsting (5/20)
 
