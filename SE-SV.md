@@ -30,12 +30,11 @@ _Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta 
 
 ## Kontaktade Landsting (5/20)
 
-### Stockholms läns landsting (Stockholm County)
+### Stockholms Läns Landsting (SLL)
 
-Contact person: Dennis Larsson, Head of Digital, Elisabeth Levander, Kanslichef
-Landstingsfullmäktige som app
+Ansvarig: Dennis Larsson, Head of Digital, Elisabeth Levander, Kanslichef
 
-Note: The app Politik [SLL](https://itunes.apple.com/se/app/politik-sll/id829013865?mt=8) is for councilors but is open to all. Includes agendas and documents for the county council meetings. ECM: Formpipe Platina
+Ledamöterna i landstingsfullmäktige använder en [iOS-app](https://itunes.apple.com/se/app/politik-sll/id829013865?mt=8) dom innehåller agenda och dokument, men den är öppen för alla. ECM: Formpipe Platina
 
 ### Västra Götalands län
 1 February 2017: Request for API sent to post@vgregion.se
