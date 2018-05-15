@@ -5,6 +5,10 @@ Den första februari 2017 fick 50 av Sveriges största kommuner och 5 landsting 
 
 Dom flesta kommuner är positiva och har gått med på att ta med detta i kravspecifkationen till kommande upphandlingar. Bara under 2017 kommer kommuner med minst 800,000 invånare därför ha med detta som krav. Två kommuner med tillsammans 200,000 invånare har kommit längre och kommer vara klara med sitt JSON API i vår/sommar 2017.
 
+Stiftelsen har även varit i kontakt med Anders Nordh (08-452 74 35, anders.nordh@skl.se) som är ansvarig för "öppen-data" hos intresseorganisationen SKL (Sveriges Kommuner och Landsting).
+
+There are 20 counties in Sweden. Each county "landsting" has a "landstingsfullmäktige" (a board of politicians voting on proposals).
+
 ### Problem
 
 Den uppenbara risken nu är att data öppnas upp i olika format och att arbete görs parallellt i kommuner med samma bakomliggande diarie-system. Kontakt med leverantörerna till diariesystemen har tagits för att förvarna om kommande krav och försöka enas om en enhetlig data formatering i JSON. Visma's produktansvarig Adam Holmkvist lät positiv, men behövde prata med sina chefer först.
@@ -24,11 +28,7 @@ _Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta 
 2. Ta fram ”best practice” för kommuners hantering av överbelastnings-attacker (dDOS), dålig prestanda (p.g.a. flaskhalsar i bakomliggande system), optimering, övervakning av API m.m. (Jag har jobbat med dessa frågor åt b.l.a. riksdag/regering (via APICA) och dagens system är så komplexa att dålig API-prestanda känns som en risk, vilket skulle påverka apparna mycket negativt). Ev. last/stress av större API:er t.e.x. riksdagen, Stockholm Läns Landsting, m.m.
 
 
-### SKL
-The head of open-data Anders Nordh (08-452 74 35, anders.nordh@skl.se) at SKL (the Swedish Association of municipalities and counties) was contacted to help.
-Logos in SVG.
 
-There are 20 counties in Sweden. Each county "landsting" has a "landstingsfullmäktige" (a board of politicians voting on proposals).
 
 ## 5/20 Counties (Regions)
 
