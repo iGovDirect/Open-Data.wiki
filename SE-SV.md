@@ -42,7 +42,7 @@ Ledamöterna i landstingsfullmäktige använder en [iOS-app](https://itunes.appl
 
 ## Svar från kontaktade kommuner (49/290)
 
-1. **Stockholm** (932 917 inv.) - In progress: Looking for a solution ([Visma Ciceron](https://www.visma.se/it-konsulttjanster/ciceron/)) Contact persons: Christer Forsberg Philip, Head of the Open Data
+1. **Stockholm** (932 917 inv.): Försöker hitta en lösning. Använder ([Visma Ciceron](https://www.visma.se/it-konsulttjanster/ciceron/)). Ansvarig: Christer Forsberg Philip, Head of the Open Data
 
 2. **Göteborg** (554 540 inv.) - Complied: Procurement process 2017 includes JSON API in requirement specification. Contact persons: Kim Lantto, Development Leader for the City of Gothenburg
 
