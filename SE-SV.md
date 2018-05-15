@@ -80,7 +80,7 @@ Request for API sent to norrkoping.kommun@norrkoping.se
 
 18. **Sundsvall** (98 214 inv.) - Request for API sent to sundsvalls.kommun@sundsvall.se
 
-19. **Halmstad** (98 095 inv.) - In progress: Looking for a solution (implementing [Visma Ciceron](https://www.visma.se/it-konsulttjanster/ciceron/)). Website built on SiteVision implemented by Pulsen. Contact persons:
+19. **Halmstad** (98 095 inv.) - In progress: Looking for a solution (implementing [Visma Ciceron](https://www.visma.se/it-konsulttjanster/ciceron/)). Website built on [SiteVision](http://www.sitevision.se) implemented by [Pulsen](http://www.pulsen.se). Contact persons:
 
 20. **Södertälje** (94 308 inv.) - Request for API sent to kontaktcenter@sodertalje.se
 
@@ -94,7 +94,7 @@ Request for API sent to norrkoping.kommun@norrkoping.se
 
 25. **Kristianstad** (82 905 inv.) - Request for API sent to kommun@kristianstad.se
 
-26. **Kungsbacka** (80 159 inv.) - Complied: JSON API will be released summer 2017 (using Lex talk)
+26. **Kungsbacka** (80 159 inv.) - Complied: JSON API will be released summer 2017 (using [Lex](https://www.solarplexusit.se/vara-produkter/lex-–-dokument-och-arendehantering-for-offentlig-forvaltning/) talk)
 
 27. **Solna** (77 807 inv.) - Request for API sent through website
 
