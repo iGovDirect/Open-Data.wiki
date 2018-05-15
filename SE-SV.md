@@ -4,7 +4,7 @@
 I februari 2017 fick 50 av Sveriges största kommuner och 5 landsting en förfrågan om att öppna data via ett JSON API ("öppen data" för mobil-appar) till kommande motioner, beslutsunderlag samt röstresultatet för kommun/landstings-fullmäktige. Begäran stöds av PSI-lagen tillsammans med offentlighetsprincipen.
 
 
-### Behov av standard
+## Behov av standard
 
 Efter att flera stora kommuner visat sig positiva och tagit med det efterfrågade i kravspecifkationen till kommande upphandlingar uppstod ett problem. Den uppenbara risken nu är att data öppnas upp i olika format och att arbete görs parallellt i kommuner med samma bakomliggande diarie-system. Kontakt med leverantörerna till diariesystemen har tagits för att förvarna om kommande krav och försöka enas om en enhetlig data formatering i JSON. Visma's produktansvarig Adam Holmkvist lät positiv, men behövde prata med sina chefer först. Stiftelsen har även tagit kontakt med Anders Nordh (08-452 74 35, anders.nordh@skl.se) som är ansvarig för "[öppna-data](https://skl.se/naringslivarbetedigitalisering/digitalisering/digitaldelaktighetoppenhet/oppnadata.oppnadata.html)" hos SKL (Sveriges Kommuner och Landsting).
 
