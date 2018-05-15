@@ -22,15 +22,9 @@ Den uppenbara risken nu är att data öppnas upp i olika format och att arbete g
 
 _Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta denna data från kommuner, genom att "skrapa data" från kommunernas webbsidor. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, las projektet ner då blev för kostsamt med skrapning (då webbsidor ändras och resulterar i att koden hela tiden måste justeras). Han är väldigt positiv till mitt lösningsförslag då det med en enhetlig data formatering i JSON löser dessa problem och deras behov av datahämtningen kan tillgodoses._
 
-
-
-
-
-
-
 ## Kontaktade Landsting (5/20)
 
-### Stockholms Läns Landsting (SLL)
+### Stockholms läns landsting (SLL)
 
 Ansvarig: Dennis Larsson, Head of Digital, Elisabeth Levander, Kanslichef
 
