@@ -8,7 +8,9 @@ _Att enbart erbjuda vanliga webbsidor med informationen är otillräckligt. Det 
 
 ## Behov av standard
 
-Efter att flera stora kommuner visat sig positiva och erbjöd sig ta med det i kravspecifkationen till kommande upphandlingar uppstod ett problem. Risken är att data öppnas upp i olika format och att arbete görs parallellt i kommuner med samma bakomliggande diarie-system. Kontakt med leverantörerna till diariesystemen har tagits för att förvarna om kommande krav och försöka enas om en enhetlig data formatering i JSON. Visma's produktansvarig Adam Holmkvist lät positiv, men behövde prata med sina chefer först. Stiftelsen har även tagit kontakt med Anders Nordh (08-452 74 35, anders.nordh@skl.se) som är ansvarig för "[öppna-data](https://skl.se/naringslivarbetedigitalisering/digitalisering/digitaldelaktighetoppenhet/oppnadata.oppnadata.html)" hos SKL (Sveriges Kommuner och Landsting).
+Efter att flera kommuner lovat att ta med det efterfrågade i kravspecifkationen till kommande upphandlingar uppstår risken att arbete görs parallellt i kommuner med samma bakomliggande diarie-system. 
+
+Kontakt med leverantörerna till diariesystemen har därför tagits för att förvarna om kommande krav och försöka enas om en enhetlig data formatering i JSON. Visma's produktansvarig Adam Holmkvist lät positiv, men behövde prata med sina chefer först. Stiftelsen har även tagit kontakt med Anders Nordh (08-452 74 35, anders.nordh@skl.se) som är ansvarig för "[öppna-data](https://skl.se/naringslivarbetedigitalisering/digitalisering/digitaldelaktighetoppenhet/oppnadata.oppnadata.html)" hos SKL (Sveriges Kommuner och Landsting).
 
 ### Förslag till lösning
 
