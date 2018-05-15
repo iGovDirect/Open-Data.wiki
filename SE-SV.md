@@ -76,7 +76,7 @@ Request for API sent to norrkoping.kommun@norrkoping.se
 
 16. **Gävle** (99 576 inv.) - Request for API sent to gavle.kommun@gavle.se
 
-17. **Nacka** (98 949 inv.) - Contact person: Mihaela Eklund (IT-Project Leader). Uses Platina from Formpipe. Looking for a solution.
+17. **Nacka** (98 949 inv.) - Contact person: Mihaela Eklund (IT-Project Leader). Uses [Platina](http://www.formpipe.com/sv/Produkter/Platina/) from Formpipe. Looking for a solution.
 
 18. **Sundsvall** (98 214 inv.) - Request for API sent to sundsvalls.kommun@sundsvall.se
 
