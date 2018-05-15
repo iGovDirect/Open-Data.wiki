@@ -8,7 +8,7 @@ _Att enbart erbjuda vanliga webbsidor med informationen är otillräckligt. Det 
 
 ## Behov av standard
 
-Efter det att flera kommuner lovat att ta med JSON-API i krav-specifikation för kommande upphandlingar av diariesystem bör en enhetlig data formatering i JSON tas fram. Stiftelsen har därför varit i kontakt med Anders Nordh (08-452 74 35, anders.nordh@skl.se) som är ansvarig för "[öppna-data](https://skl.se/naringslivarbetedigitalisering/digitalisering/digitaldelaktighetoppenhet/oppnadata.oppnadata.html)" hos SKL (Sveriges Kommuner och Landsting) och leverantörer till diariesystem (t.e.x. Visma's produktansvarig Adam Holmkvist).
+Efter det att flera kommuner lovat att ta med öppen-data (JSON-API) i krav-specifikation för kommande upphandlingar bör en enhetlig data formatering tas fram. Stiftelsen har därför varit i kontakt med Anders Nordh (08-452 74 35, anders.nordh@skl.se) som är ansvarig för "[öppna-data](https://skl.se/naringslivarbetedigitalisering/digitalisering/digitaldelaktighetoppenhet/oppnadata.oppnadata.html)" hos SKL (Sveriges Kommuner och Landsting) och leverantörer av diariesystemen (t.e.x. Visma's produktansvarig Adam Holmkvist) för att inleda en dialog.
 
 ### Förslag till lösning
 
