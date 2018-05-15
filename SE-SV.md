@@ -16,7 +16,7 @@ Efter att flera stora kommuner visat sig positiva och tagit med det efterfrågad
 
 ### Tidigare försök
 
-_Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta denna data från kommuner, genom att "skrapa data" från kommunernas webbsidor. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, las projektet ner då blev för kostsamt med skrapning (då webbsidor ändras och resulterar i att koden hela tiden måste justeras). Han är väldigt positiv till mitt lösningsförslag då det med en enhetlig data formatering i JSON löser dessa problem och deras behov av datahämtningen kan tillgodoses._
+_Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta denna data från kommuner, genom att "skrapa data" från kommunernas webbsidor. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, las projektet ner då blev för kostsamt med skrapning (då webbsidor ändras och resulterar i att koden hela tiden måste justeras)._
 
 ## Svar från kontaktade landsting (5/20)
 
