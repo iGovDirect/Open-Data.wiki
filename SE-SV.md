@@ -60,7 +60,7 @@ SKL
 The head of open-data Anders Nordh (08-452 74 35, anders.nordh@skl.se) at SKL (the Swedish Association of municipalities and counties) was contacted to help.
 Logos in SVG.
 
-## 50/200 Municipalities
+## 50/290 Municipalities
 
 1. **Stockholm** (932 917 inhabitants) - In progress: Looking for a solution (ECM: Ciceron) Contact persons: Christer Forsberg Philip, Head of the Open Data
 
