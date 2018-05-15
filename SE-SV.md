@@ -114,7 +114,7 @@ Request for API sent to norrkoping.kommun@norrkoping.se
 
 09. **Mölndal** (64 056 inv.) - Complied: Procurement process 2017 includes JSON API in requirement specification. Contact persons: Josefin Ludvigsson
 
-10. **Varberg** (61 571 inv.) - Contact person: Markus Andersson, Uses Public 360°
+10. **Varberg** (61 571 inv.) - Contact person: Markus Andersson, Uses [Public 360°](https://www.software-innovation.com/products/public-360/what-is-public-360)
 
 11. **Östersund** (61 556 inv.) - Request for API sent to kundcenter@ostersund.se
 
