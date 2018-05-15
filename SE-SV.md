@@ -12,7 +12,7 @@ Efter det att flera kommuner lovat att ta med öppen-data (JSON-API) i krav-spec
 
 ### Förslag till lösning
 
-1. Att ta fram en tydlig implementerings-guide för leverantörer av diarie-system (kravspec.) i samarbete med intresserade t.e.x. Stockholm’s Läns Landsting (intresserade), Stockholm Stad, Göteborg Stad (mycket intresserade), Linköping (mycket intresserade), Lund (intresserade, API ev. klart), Kungsbacka (intresserade, API ev. klart).
+1. Att ta fram en tydlig implementerings-guide för leverantörer av diarie-system (kravspec.) i samarbete med intresserade t.e.x. Stockholm’s Läns Landsting (intresserade), Stockholm Stad, Göteborg Stad (mycket intresserade), Linköping (mycket intresserade), Lund (intresserade, API ev. klart), Kungsbacka (intresserade, API ev. klart). Se ett enkelt förslag [här](https://github.com/iGovDirect/Standardized-Open-Data/wiki).
   
 2. Ta fram ”best practice” för övervakning av API:er, skydd mot överbelastnings-attacker (dDOS), åtgärder mot dålig prestanda (p.g.a. flaskhalsar i bakomliggande system), last/stress-test av API m.m.
 
