@@ -1,7 +1,7 @@
 
 # Förfrågan till kommuner och landsting
 
-I februari 2017 fick 50 av Sveriges största kommuner och 5 landsting en förfrågan om att öppna data via ett JSON API ("öppen data" för mobil-appar) till kommande motioner, beslutsunderlag samt röstresultatet för kommun/landstings-fullmäktige. Begäran stöds av PSI-lagen tillsammans med offentlighetsprincipen och faktumet att medborgarna förväntar sig detta av kommuner och landsting.
+I februari 2017 fick 50 av Sveriges största kommuner och 5 landsting en förfrågan om att öppna data via ett JSON API ("öppen data" för mobil-appar) till kommande motioner, beslutsunderlag samt röstresultatet för kommun/landstings-fullmäktige. Begäran stöds av PSI-lagen tillsammans med offentlighetsprincipen.
 
 ## Svar från kommuner och landsting
 De flesta kommuner är positiva och har gått med på att ta med detta i kravspecifkationen till kommande upphandlingar. Under 2017 kommer kommuner med över 800,000 invånare därför ha med detta som krav. Två kommuner med tillsammans 200,000 invånare har kommit längre och kommer vara klara med sitt JSON API i vår/sommar 2017.
