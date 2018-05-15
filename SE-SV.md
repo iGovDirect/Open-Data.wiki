@@ -3,16 +3,12 @@
 
 I februari 2017 fick 50 av Sveriges största kommuner och 5 landsting en förfrågan om att öppna data via ett JSON API ("öppen data" för mobil-appar) till kommande motioner, beslutsunderlag samt röstresultatet för kommun/landstings-fullmäktige. Begäran stöds av PSI-lagen tillsammans med offentlighetsprincipen.
 
-## Svar från kommuner och landsting
-De flesta kommuner är positiva och har gått med på att ta med detta i kravspecifkationen till kommande upphandlingar. Under 2017 kommer kommuner med över 800,000 invånare därför ha med detta som krav. Två kommuner med tillsammans 200,000 invånare har kommit längre och kommer vara klara med sitt JSON API i vår/sommar 2017.
-
 
 ### Behov av standard
 
-Den uppenbara risken nu är att data öppnas upp i olika format och att arbete görs parallellt i kommuner med samma bakomliggande diarie-system. Kontakt med leverantörerna till diariesystemen har tagits för att förvarna om kommande krav och försöka enas om en enhetlig data formatering i JSON. Visma's produktansvarig Adam Holmkvist lät positiv, men behövde prata med sina chefer först. Stiftelsen har även tagit kontakt med Anders Nordh (08-452 74 35, anders.nordh@skl.se) som är ansvarig för "[öppna-data](https://skl.se/naringslivarbetedigitalisering/digitalisering/digitaldelaktighetoppenhet/oppnadata.oppnadata.html)" hos SKL (Sveriges Kommuner och Landsting).
+Efter att flera stora kommuner visat sig positiva och tagit med det efterfrågade i kravspecifkationen till kommande upphandlingar uppstod ett problem. Den uppenbara risken nu är att data öppnas upp i olika format och att arbete görs parallellt i kommuner med samma bakomliggande diarie-system. Kontakt med leverantörerna till diariesystemen har tagits för att förvarna om kommande krav och försöka enas om en enhetlig data formatering i JSON. Visma's produktansvarig Adam Holmkvist lät positiv, men behövde prata med sina chefer först. Stiftelsen har även tagit kontakt med Anders Nordh (08-452 74 35, anders.nordh@skl.se) som är ansvarig för "[öppna-data](https://skl.se/naringslivarbetedigitalisering/digitalisering/digitaldelaktighetoppenhet/oppnadata.oppnadata.html)" hos SKL (Sveriges Kommuner och Landsting).
 
 ### Förslag till lösning
-
 
 1. Att ta fram en tydlig implementerings-guide för leverantörer av diarie-system (kravspec.) i samarbete med t.e.x. Stockholm’s Läns Landsting (intresserade), Stockholm Stad, Göteborg Stad (mycket intresserade), Linköping (mycket intresserade), Lund (akut intresserade, API klart i vår), Kungsbacka (akut intresserade, API klart i vår/sommar).
   
@@ -22,7 +18,7 @@ Den uppenbara risken nu är att data öppnas upp i olika format och att arbete g
 
 _Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta denna data från kommuner, genom att "skrapa data" från kommunernas webbsidor. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, las projektet ner då blev för kostsamt med skrapning (då webbsidor ändras och resulterar i att koden hela tiden måste justeras). Han är väldigt positiv till mitt lösningsförslag då det med en enhetlig data formatering i JSON löser dessa problem och deras behov av datahämtningen kan tillgodoses._
 
-## Kontaktade Landsting (5/20)
+## Svar från kontaktade landsting (5/20)
 
 ### Stockholms läns landsting (SLL)
 
@@ -44,7 +40,7 @@ Ledamöterna i landstingsfullmäktige använder en [iOS-app](https://itunes.appl
 
 
 
-## Kontaktade kommuner (49/290)
+## Svar från kontaktade kommuner (49/290)
 
 1. **Stockholm** (932 917 inv.) - In progress: Looking for a solution (ECM: Ciceron) Contact persons: Christer Forsberg Philip, Head of the Open Data
 
