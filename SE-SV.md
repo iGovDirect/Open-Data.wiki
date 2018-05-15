@@ -5,7 +5,7 @@ Den första februari 2017 fick 50 av Sveriges största kommuner och 5 landsting 
 
 Dom flesta kommuner är positiva och har gått med på att ta med detta i kravspecifkationen till kommande upphandlingar. Bara under 2017 kommer kommuner med minst 800,000 invånare därför ha med detta som krav. Två kommuner med tillsammans 200,000 invånare har kommit längre och kommer vara klara med sitt JSON API i vår/sommar 2017.
 
-Stiftelsen har även varit i kontakt med Anders Nordh (08-452 74 35, anders.nordh@skl.se) som är ansvarig för "öppen-data" hos intresseorganisationen SKL (Sveriges Kommuner och Landsting).
+Stiftelsen har även varit i kontakt med Anders Nordh (08-452 74 35, anders.nordh@skl.se) som är ansvarig för "[öppna-data](https://skl.se/naringslivarbetedigitalisering/digitalisering/digitaldelaktighetoppenhet/oppnadata.oppnadata.html)" hos intresseorganisationen SKL (Sveriges Kommuner och Landsting).
 
 There are 20 counties in Sweden. Each county "landsting" has a "landstingsfullmäktige" (a board of politicians voting on proposals).
 
