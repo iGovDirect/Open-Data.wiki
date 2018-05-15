@@ -1,7 +1,7 @@
 
 # Förfrågan till kommuner och landsting
 
-I början av 2017 ombads Sveriges största kommuner (50 av 290) och landsting (5 av 20) att "öppna data" för tredje parts via JSON API. Datan som efterfrågades var kommande motioner, beslutsunderlag samt röstresultatet för kommun/landstings-fullmäktige. Som stöd till begäran nämndes PSI-lagen, offentlighetsprincipen samt att vanliga webbsidor är olämpliga. Detta bevisades även när ett Vinnova stött projekt som "skrapade" kommunernas webbsidorlas ner. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, blir det för kostsamt med skrapning då webbsidor ändras och resulterar i att koden hela tiden måste justeras.
+I början av 2017 ombads Sveriges största kommuner (50 av 290) och landsting (5 av 20) att "öppna data" för tredje parts via JSON API. Data som efterfrågades var kommande motioner, beslutsunderlag samt röstresultatet för kommun/landstings-fullmäktige. Som stöd till begäran nämndes PSI-lagen, offentlighetsprincipen samt att vanliga webbsidor är olämpliga. Detta bevisades även när ett Vinnova stött projekt som "skrapade" kommunernas webbsidorlas ner. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, blir det för kostsamt med skrapning då webbsidor ändras och resulterar i att koden hela tiden måste justeras.
 
 
 ## Behov av standard
