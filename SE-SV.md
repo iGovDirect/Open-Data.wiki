@@ -1,22 +1,15 @@
 
 # Förfrågan till kommuner och landsting
 
-Den första februari 2017 fick 50 av Sveriges största kommuner och 5 landsting en förfrågan om att öppna data via ett JSON API ("öppen data" för mobil-appar) till kommande motioner, beslutsunderlag samt röstresultatet för kommun/landstings-fullmäktige. Begäran stöds av PSI-lagen tillsammans med offentlighetsprincipen och faktumet att medborgarna förväntar sig detta av kommuner och landsting.
+I februari 2017 fick 50 av Sveriges största kommuner och 5 landsting en förfrågan om att öppna data via ett JSON API ("öppen data" för mobil-appar) till kommande motioner, beslutsunderlag samt röstresultatet för kommun/landstings-fullmäktige. Begäran stöds av PSI-lagen tillsammans med offentlighetsprincipen och faktumet att medborgarna förväntar sig detta av kommuner och landsting.
 
 ## Svar från kommuner och landsting
-Dom flesta kommuner är positiva och har gått med på att ta med detta i kravspecifkationen till kommande upphandlingar. Bara under 2017 kommer kommuner med minst 800,000 invånare därför ha med detta som krav. Två kommuner med tillsammans 200,000 invånare har kommit längre och kommer vara klara med sitt JSON API i vår/sommar 2017.
+De flesta kommuner är positiva och har gått med på att ta med detta i kravspecifkationen till kommande upphandlingar. Under 2017 kommer kommuner med över 800,000 invånare därför ha med detta som krav. Två kommuner med tillsammans 200,000 invånare har kommit längre och kommer vara klara med sitt JSON API i vår/sommar 2017.
 
 
-### Problem
+### Behov av standard
 
 Den uppenbara risken nu är att data öppnas upp i olika format och att arbete görs parallellt i kommuner med samma bakomliggande diarie-system. Kontakt med leverantörerna till diariesystemen har tagits för att förvarna om kommande krav och försöka enas om en enhetlig data formatering i JSON. Visma's produktansvarig Adam Holmkvist lät positiv, men behövde prata med sina chefer först. Stiftelsen har även tagit kontakt med Anders Nordh (08-452 74 35, anders.nordh@skl.se) som är ansvarig för "[öppna-data](https://skl.se/naringslivarbetedigitalisering/digitalisering/digitaldelaktighetoppenhet/oppnadata.oppnadata.html)" hos SKL (Sveriges Kommuner och Landsting).
-
-
-
-### Tidigare försök
-
-_Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta denna data från kommuner, genom att "skrapa data" från kommunernas webbsidor. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, las projektet ner då blev för kostsamt med skrapning (då webbsidor ändras och resulterar i att koden hela tiden måste justeras). Han är väldigt positiv till mitt lösningsförslag då det med en enhetlig data formatering i JSON löser dessa problem och deras behov av datahämtningen kan tillgodoses._
-
 
 ### Förslag till lösning
 
@@ -25,10 +18,17 @@ _Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta 
   
 2. Ta fram ”best practice” för kommuners hantering av överbelastnings-attacker (dDOS), dålig prestanda (p.g.a. flaskhalsar i bakomliggande system), optimering, övervakning av API m.m. (Jag har jobbat med dessa frågor åt b.l.a. riksdag/regering (via APICA) och dagens system är så komplexa att dålig API-prestanda känns som en risk, vilket skulle påverka apparna mycket negativt). Ev. last/stress av större API:er t.e.x. riksdagen, Stockholm Läns Landsting, m.m.
 
+### Tidigare försök
+
+_Ett Vinnova-stött projektet kallat ”Protokollet” har försökt att hämta denna data från kommuner, genom att "skrapa data" från kommunernas webbsidor. Efter kontakt med Leonard Wallentin, en av journalisterna bakom projektet, las projektet ner då blev för kostsamt med skrapning (då webbsidor ändras och resulterar i att koden hela tiden måste justeras). Han är väldigt positiv till mitt lösningsförslag då det med en enhetlig data formatering i JSON löser dessa problem och deras behov av datahämtningen kan tillgodoses._
 
 
 
-## Kontaktade Landsting/Regioner (5/20)
+
+
+
+
+## Kontaktade Landsting (5/20)
 
 ### Stockholms läns landsting (Stockholm County)
 
