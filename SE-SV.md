@@ -42,7 +42,7 @@ Ledamöterna i landstingsfullmäktige använder en [iOS-app](https://itunes.appl
 
 ## Svar från kontaktade kommuner (49/290)
 
-1. **Stockholm** (932 917 inv.) - In progress: Looking for a solution (ECM: Ciceron) Contact persons: Christer Forsberg Philip, Head of the Open Data
+1. **Stockholm** (932 917 inv.) - In progress: Looking for a solution ([Visma Ciceron](https://www.visma.se/it-konsulttjanster/ciceron/)) Contact persons: Christer Forsberg Philip, Head of the Open Data
 
 2. **Göteborg** (554 540 inv.) - Complied: Procurement process 2017 includes JSON API in requirement specification. Contact persons: Kim Lantto, Development Leader for the City of Gothenburg
 
@@ -68,7 +68,7 @@ Request for API sent to norrkoping.kommun@norrkoping.se
 
 12. **Lund** (118 150 inv.) - Complied: Working on JSON API targeting release spring 2017. (ECM: Formpipe w3d3)
 
-13. **Borås** (109 591 inv.) - Request for API sent to boras.stad@boras.se. Will change to Ciceron 2017
+13. **Borås** (109 591 inv.) - Request for API sent to boras.stad@boras.se. Will change to [Visma Ciceron](https://www.visma.se/it-konsulttjanster/ciceron/) 2017
 
 14. **Huddinge** (106 940 inv.). Uses W3D3 från Formpipe.
 
@@ -80,7 +80,7 @@ Request for API sent to norrkoping.kommun@norrkoping.se
 
 18. **Sundsvall** (98 214 inv.) - Request for API sent to sundsvalls.kommun@sundsvall.se
 
-19. **Halmstad** (98 095 inv.) - In progress: Looking for a solution (implementing Visma Ciceron). Website built on SiteVision implemented by Pulsen. Contact persons:
+19. **Halmstad** (98 095 inv.) - In progress: Looking for a solution (implementing [Visma Ciceron](https://www.visma.se/it-konsulttjanster/ciceron/)). Website built on SiteVision implemented by Pulsen. Contact persons:
 
 20. **Södertälje** (94 308 inv.) - Request for API sent to kontaktcenter@sodertalje.se
 
@@ -88,7 +88,7 @@ Request for API sent to norrkoping.kommun@norrkoping.se
 
 22. **Karlstad** (89 945 inv.) - Request for API sent to karlstadskommun@karlstad.se
 
-23. **Växsjö** (89 120 inv.) - Request for API sent to info@vaxjo.se. Uses Ciceron
+23. **Växsjö** (89 120 inv.) - Request for API sent to info@vaxjo.se. Uses [Visma Ciceron](https://www.visma.se/it-konsulttjanster/ciceron/)
 
 24. **Haninge** (85 245 inv.) - Contact person: Jenny Lagebjörk, Administrative Director, 08-606 48 90 Status: Uses Formpipe W3DC and Meetings, but is considering Meetings Plus App. Was asked to include in the requirement specifications that the API the iPad app uses is also made public, hence open-data (JSON API).
 
