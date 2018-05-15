@@ -1,1 +1,1 @@
-Whilst Sweden is the Pilot, United Kingdom is next in line.
+Whilst Sweden is the Pilot, similar requests for open-api's should be made in time for United States, United Kingdom, Spain and other countries. 
