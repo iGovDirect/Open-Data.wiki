@@ -1,6 +1,6 @@
 # Standardized-Open-Data
 
-While most European Parlaments already comply to the EU directive of sharing it's data through API's, many regions/counties and municipalities struggle to comply. The non-profit iGov.Direct® Foundation has therefor initiated a project in Sweden to try to help setting a standardized API structure for all interested parties.
+While most European Parlaments already comply to the EU directive of sharing it's data through API's, many regions/counties and municipalities struggle to comply. The non-profit iGov.Direct® Foundation has therefor initiated a project, piloting in Sweden, to try to help setting a standardized API structure for all interested parties.
 
 The following is a first draft of the content:
 
@@ -10,7 +10,7 @@ The following is a first draft of the content:
   
 3. Results of votes
 
-As the data is required in the JSON format (the de facto standard for mobile apps) and a common output is needed, please find the the suggested format below.
+As the data is required in the [JSON](http://www.json.org) format (the de facto standard for mobile apps) and a common output is needed, please find the the suggested format below.
 
 JSON Files
 The file type for JSON files is ".json"
