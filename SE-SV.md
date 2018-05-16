@@ -41,14 +41,13 @@ Ledamöterna i landstingsfullmäktige använder en [iOS-app](https://itunes.appl
 
 ## Svar från kontaktade kommuner (49/290)
 
-1. **Stockholm:** 932 917 inv., Ansvarig: Christer Forsberg Philip, Leverantör: [Visma Ciceron](https://www.visma.se/it-konsulttjanster/ciceron/), Status: Försöker hitta en lösning.
+1. **Stockholm:** (932 917 inv.), Ansvarig: Christer Forsberg Philip, Leverantör: [Visma Ciceron](https://www.visma.se/it-konsulttjanster/ciceron/), Status: Försöker hitta en lösning.
 
 2. **Göteborg** (554 540 inv.), Ansvarig: Kim Lantto, Leverantör: IBM Lotus Notes/Domino. Status: Har lovat ta med JSON API i kravspecifikation i kommande inköpsprocess. 
 
-3. **Malmö** (326 645 inv.) - Request for API sent to malmostad@malmo.se
+3. **Malmö** (326 645 inv.), Ansvarig: Request for API sent to malmostad@malmo.se
 
-4. **Uppsala** (213 333 inv.) - Förfrågan skickad till uppsala.kommun@uppsala.se. Olle Bergdahl, E-strateg
-Kommunledningskontoret
+4. **Uppsala** (213 333 inv.), Ansvarig: Olle Bergdahl, Leverantör:, Status: 
 
 5. **Linköping** (155 219 inv.) - Uses [W3D3](http://www.formpipe.com/sv/Produkter/W3D3/) från Formpipe. Started a project to standardize data output, but abandon it due to not enough time. Very interested in acting as a pilot for a upgrade. Contact persons: Susanne Aman, Permanent Secretary. Lars-Åke Ekström, Administrative Business Developer
 
