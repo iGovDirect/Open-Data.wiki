@@ -51,7 +51,7 @@ Ledamöterna i landstingsfullmäktige använder en [iOS-app](https://itunes.appl
 
 5. **Linköping** (155 219 inv.) - Uses [W3D3](http://www.formpipe.com/sv/Produkter/W3D3/) från Formpipe. Started a project to standardize data output, but abandon it due to not enough time. Very interested in acting as a pilot for a upgrade. Contact persons: Susanne Aman, Permanent Secretary. Lars-Åke Ekström, Administrative Business Developer
 
-6. **Västerås** (146 705 inv.), Ansvarig: Bo Dahllöf, Leverantör:, Status: Kommunen har en [sida](http://www.vasteras.se/mall-sidor/psi-data.html ) för öppen data, men där saknas de efterfrågade handlingarna. Hänvisar till stadens chefsjurist Oscar Arnell via oscar.arnell@vasteras.se alternativt via 021-391713.
+6. **Västerås** (146 705 inv.), Ansvarig: Bo Dahllöf, Leverantör:, Status: Kommunen har en [sida](http://www.vasteras.se/mall-sidor/psi-data.html ) för öppen data, men där saknas de efterfrågade handlingarna. Hänvisar till stadens chefsjurist Oscar Arnell oscar.arnell@vasteras.se alternativt via 021-391713.
 
 7. **Örebro** (145 920 inv.) - Request for API sent to servicecenter@orebro.se
 
