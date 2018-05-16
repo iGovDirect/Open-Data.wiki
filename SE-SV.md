@@ -43,7 +43,7 @@ Ledamöterna i landstingsfullmäktige använder en [iOS-app](https://itunes.appl
 
 1. **Stockholm** (932 917 inv.), Ansvarig: Christer Forsberg Philip, Leverantör: [Visma Ciceron](https://www.visma.se/it-konsulttjanster/ciceron/), Status: Försöker hitta en lösning.
 
-2. **Göteborg** (554 540 inv.), Ansvarig: Kim Lantto, Procurement process 2017 includes JSON API in requirement specification. 
+2. **Göteborg** (554 540 inv.), Ansvarig: Kim Lantto, Leverantör:lotus notes/domino. Har lovat ta med JSON API i kravspecifikation i kommande inköpsprocess. 
 
 3. **Malmö** (326 645 inv.) - Request for API sent to malmostad@malmo.se
 
