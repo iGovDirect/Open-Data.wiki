@@ -1,5 +1,5 @@
 
-# Digital demokrati
+# Digital demokrati och öppen-data.
 
 I början av 2017 skickade den ideella svenska stiftelsen iGov.Direct® ut en förfrågan till Sveriges största kommuner och landsting. Stiftelsen bad om tillgång till viss offentlig data elektroniskt via s.k. "öppen data" (via JSON-API). Det som efterfrågades var kommande motioner, beslutsunderlag samt röstresultat för kommun/landstings-fullmäktige till att användas i stiftelsens uppdrag med att ta fram ett system för [digital demokrati](https://igov.direct/se). Som stöd till begäran nämndes PSI-lagen och offentlighetsprincipen. 
 
