@@ -15,17 +15,15 @@
 |                                               |  |
 | Bistånd (utrikes)  | XX | 79700                  |             |
 |                                               |  |
-| Brott och straff (UO 4)  | XX | 45900                  |             |
+| Sjukvård och äldreomsorg  | XX | 178100                  |             |
 |                                               |  |
-| Brott och straff (UO 4)  | XX | 45900                  |             |
+| Annat  | XX | 112300                  |             |
 |                                               |  |
-| Brott och straff (UO 4)  | XX | 45900                  |             |
+| Ekonomisk trygghet för familjer och barn  | XX | 95200                  |             |
 |                                               |  |
-| Brott och straff (UO 4)  | XX | 45900                  |             |
+| Arbete och utbildning  | XX | 174200                  |             |
 |                                               |  |
 
-
-Försvar (UO 6)] = Igov Category [Defense] = 
 
  
 
