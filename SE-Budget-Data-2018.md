@@ -9,7 +9,7 @@
 |                                               |    |                |                  |                      |
 | |  |                 |    || Brott och straff (UO 4)  | Justice | 45900  |             |
 |                                               |  |
-| Försvar (UO 6)  | XX | 53500  |             |
+| Försvar (UO 6)  | Defense | 53500  |             |
 |                                               |  |
 | Bistånd (inrikes)  | XX | 148300  |             |
 |                                               |  |
