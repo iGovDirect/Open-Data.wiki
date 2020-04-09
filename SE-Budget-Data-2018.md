@@ -11,7 +11,7 @@
 |                                               |  |
 | Försvar (UO 6)  | Defense | 53500  |             |
 |                                               |  |
-| Bistånd (inrikes)  | XX | 148300  |             |
+| Bistånd (inrikes)  | Integration | 148300  |             |
 |                                               |  |
 | Bistånd (utrikes)  | XX | 79700  |             |
 |                                               |  |
